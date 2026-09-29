@@ -23,7 +23,6 @@
 
 ## ⚡ **Engineer Dossier**
 
-<img align="right" alt="Ridhima Sharma Profile Photo" width="260" src="https://raw.githubusercontent.com/RidhimaSharma11404/portfolio/main/assets/avatar.jpg">
 
 ```json
 {

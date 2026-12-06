@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/🎓_Degree-B.Tech_CSE_(AI_&_ML)-7928CA?style=for-the-badge&logo=microsoft-academic&logoColor=white" />
-  <img src="https://img.shields.io/badge/🏛️_University-VIT_Bhopal-0070F3?style=for-the-badge&logo=google-scholar&logoColor=white" />
+  <img src="https://img.shields.io/badge/🏛️_University-VIT-0070F3?style=for-the-badge&logo=google-scholar&logoColor=white" />
   <img src="https://img.shields.io/badge/⚡_Focus-Backend_&_AI_Systems-00DFD8?style=for-the-badge" />
 </p>
 
